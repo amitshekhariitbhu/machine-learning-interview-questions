@@ -646,7 +646,9 @@ For all AI Engineering Interview – Questions and Answers: Refer to [AI Enginee
 - Explain Correlation vs Causation.
 - What are Type I and Type II errors?
 - What is a p-value? What does statistical significance mean?
+    - Answer: [What is a p-value and how is it interpreted?](https://outcomeschool.com/blog/p-value)
 - Explain p-values and their limitations.
+    - Answer: [What is a p-value and how is it interpreted?](https://outcomeschool.com/blog/p-value)
 - What is hypothesis testing, and when is it used in ML?
 - What statistical tests would you use to compare two models?
 - How do you assess if a feature is statistically significant?
