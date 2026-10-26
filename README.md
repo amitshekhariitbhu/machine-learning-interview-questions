@@ -304,6 +304,8 @@ For all AI Engineering Interview – Questions and Answers: Refer to [AI Enginee
     - Answer: [How do LSTM and GRU work?](https://outcomeschool.com/blog/lstm-and-gru)
 - What are the main gates in LSTM and their roles?
     - Answer: [How do LSTM and GRU work?](https://outcomeschool.com/blog/lstm-and-gru)
+- What is teacher forcing?
+    - Answer: [What is Teacher Forcing in Sequence Models?](https://outcomeschool.com/blog/teacher-forcing)
 - How to identify exploding gradient issues in your model?
     - Answer: [Why do vanishing and exploding gradients happen?](https://outcomeschool.com/blog/vanishing-and-exploding-gradients)
 - What is mixed precision training, and why is it used?
