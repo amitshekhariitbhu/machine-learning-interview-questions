@@ -575,6 +575,9 @@ For all AI Engineering Interview – Questions and Answers: Refer to [AI Enginee
 - How would you build a system to detect anomalies in network traffic?
 - How do you choose the right machine learning algorithm?
 - What is model drift, and how do you handle it?
+    - Answer: [How do data drift and concept drift differ?](https://outcomeschool.com/blog/data-drift-vs-concept-drift)
+- What is the difference between data drift and concept drift?
+    - Answer: [How do data drift and concept drift differ?](https://outcomeschool.com/blog/data-drift-vs-concept-drift)
 - How would you handle large-scale data for training?
 - How do you deal with noisy data in machine learning models?
 - What strategies would you use to optimize the training time for a deep learning model?
