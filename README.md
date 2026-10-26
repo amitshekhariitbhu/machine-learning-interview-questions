@@ -662,6 +662,7 @@ For all AI Engineering Interview – Questions and Answers: Refer to [AI Enginee
 - What is the difference between correlation and covariance?
 - What does a correlation coefficient of +1, 0, and -1 indicate?
 - Explain Correlation vs Causation.
+    - Answer: [How does Causal Inference work?](https://outcomeschool.com/blog/causal-inference)
 - What are Type I and Type II errors?
 - What is a p-value? What does statistical significance mean?
     - Answer: [What is a p-value and how is it interpreted?](https://outcomeschool.com/blog/p-value)
