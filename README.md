@@ -510,6 +510,8 @@ For all AI Engineering Interview – Questions and Answers: Refer to [AI Enginee
     - Answer: [How does Sliding Window Attention work?](https://outcomeschool.com/blog/how-does-sliding-window-attention-work)
 - How do Attention Sinks work?
     - Answer: [How do Attention Sinks work?](https://outcomeschool.com/blog/how-do-attention-sinks-work)
+- How does Linear Attention work?
+    - Answer: [How does Linear Attention work?](https://outcomeschool.com/blog/linear-attention)
 
 ### Model Evaluation
 
