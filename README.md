@@ -177,6 +177,8 @@ For all AI Engineering Interview – Questions and Answers: Refer to [AI Enginee
 - What is the decision boundary in classifiers?
 - Explain Naive Bayes.
     - Answer: [How does Naive Bayes work?](https://outcomeschool.com/blog/naive-bayes)
+- Explain Hidden Markov Models (HMM). What is the Viterbi algorithm?
+    - Answer: [How does a Hidden Markov Model work?](https://outcomeschool.com/blog/hidden-markov-model-hmm)
 - What is Dimensionality Reduction?
 - Explain PCA (Principal Component Analysis). How does it work? When would you use it?
     - Answer: [How does PCA work?](https://outcomeschool.com/blog/principal-component-analysis-pca)
