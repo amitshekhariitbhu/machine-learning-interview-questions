@@ -386,6 +386,8 @@ For all AI Engineering Interview – Questions and Answers: Refer to [AI Enginee
     - Answer: [How does a face recognition system work?](https://outcomeschool.com/blog/face-recognition)
 - How does human pose estimation work?
     - Answer: [How does human pose estimation work?](https://outcomeschool.com/blog/human-pose-estimation)
+- How does deepfake detection work?
+    - Answer: [How does deepfake detection spot AI-generated video?](https://outcomeschool.com/blog/deepfake-detection)
 - What are the steps to build an image recognition system?
 - What are the challenges in real-time object tracking?
 - What is feature extraction in computer vision?
