@@ -169,6 +169,7 @@ For all AI Engineering Interview – Questions and Answers: Refer to [AI Enginee
 - Explain K-Means Clustering. How does it work? Limitations?
     - Answer: [How does K-Means Clustering work?](https://outcomeschool.com/blog/k-means-clustering)
 - Explain Support Vector Machines (SVM). What is the kernel trick?
+    - Answer: [How does a Support Vector Machine (SVM) work?](https://outcomeschool.com/blog/support-vector-machine-svm)
 - What is the decision boundary in classifiers?
 - Explain Naive Bayes.
     - Answer: [How does Naive Bayes work?](https://outcomeschool.com/blog/naive-bayes)
