@@ -204,6 +204,7 @@ For all AI Engineering Interview – Questions and Answers: Refer to [AI Enginee
 - Explain Feature selection vs feature extraction.
 - How would you create new features from existing ones?
 - How do you approach a dataset with highly imbalanced classes?
+    - Answer: [How does SMOTE handle imbalanced datasets?](https://outcomeschool.com/blog/smote-for-imbalanced-datasets)
 - How do you select features for a model?
 - Why and how do you split data into a train, test, and validation set?
     - Answer: [Why do we split data into train, validation, and test sets?](https://outcomeschool.com/blog/train-validation-test-split)
@@ -527,6 +528,7 @@ For all AI Engineering Interview – Questions and Answers: Refer to [AI Enginee
 - What is the ROC curve? What is AUC?
     - Answer: [How does the ROC curve and AUC work?](https://outcomeschool.com/blog/roc-curve-and-auc)
 - How do you handle imbalanced datasets?
+    - Answer: [How does SMOTE handle imbalanced datasets?](https://outcomeschool.com/blog/smote-for-imbalanced-datasets)
 - What are common evaluation metrics for Regression?
 - What's the difference between MAE, MSE, and RMSE?
 - How do you choose the right evaluation metric for a given problem?
