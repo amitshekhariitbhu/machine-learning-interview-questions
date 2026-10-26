@@ -517,6 +517,8 @@ For all AI Engineering Interview – Questions and Answers: Refer to [AI Enginee
     - Answer: [How do Attention Sinks work?](https://outcomeschool.com/blog/how-do-attention-sinks-work)
 - How does Linear Attention work?
     - Answer: [How does Linear Attention work?](https://outcomeschool.com/blog/linear-attention)
+- What is Mamba, and how does it compare to Transformers?
+    - Answer: [How does Mamba work?](https://outcomeschool.com/blog/mamba)
 
 ### Model Evaluation
 
