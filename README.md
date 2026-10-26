@@ -427,6 +427,8 @@ For all AI Engineering Interview – Questions and Answers: Refer to [AI Enginee
     - Answer: [Decoding Transformer Architecture](https://outcomeschool.com/blog/decoding-transformer-architecture) and [Math behind Attention - Q, K, and V](https://outcomeschool.com/blog/math-behind-attention-qkv)
 - What is Grouped-Query Attention (GQA), and how does it differ from Multi-Head Attention (MHA)?
     - Answer: [Grouped Query Attention](https://outcomeschool.com/blog/grouped-query-attention)
+- What is Multi-Head Latent Attention (MLA), and how does it reduce the KV cache?
+    - Answer: [How does Multi-Head Latent Attention work?](https://outcomeschool.com/blog/multi-head-latent-attention-mla)
 - What are Feed-Forward Networks in LLMs?
     - Answer: [Feed-Forward Networks in LLMs](https://outcomeschool.com/blog/feed-forward-networks-in-llms)
 - Tokenization in Large Language Models (LLMs).
