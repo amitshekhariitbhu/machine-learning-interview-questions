@@ -330,6 +330,8 @@ For all AI Engineering Interview – Questions and Answers: Refer to [AI Enginee
 - Why does Diffusion work better than Auto-Regression?
 - What is flow matching, and how is it different from diffusion models?
     - Answer: [How does flow matching train a generative model?](https://outcomeschool.com/blog/flow-matching)
+- What is Neural Architecture Search (NAS)?
+    - Answer: [What is neural architecture search?](https://outcomeschool.com/blog/neural-architecture-search-nas)
 - Explain transfer learning and when to use it.
 - What are Multimodal AI models, and how do they process different types of data?
     - Answer: [Multimodal AI](https://outcomeschool.com/blog/multimodal-ai)
