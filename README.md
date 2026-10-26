@@ -227,6 +227,8 @@ For all AI Engineering Interview – Questions and Answers: Refer to [AI Enginee
     - Answer: [Hyperparameter tuning](https://outcomeschool.com/blog/hyperparameter-tuning)
 - What is model quantization, and when would you use it?
     - Answer: [Quantization](https://outcomeschool.com/blog/how-does-model-quantization-work)
+- What is model pruning? Explain structured vs unstructured pruning.
+    - Answer: [How does Model Pruning work?](https://outcomeschool.com/blog/model-pruning)
 - How do you ensure fairness and reduce bias in ML models?
 - Explain Grid Search vs Random Search vs Bayesian Optimization.
     - Answer: [Hyperparameter tuning](https://outcomeschool.com/blog/hyperparameter-tuning)
