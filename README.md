@@ -221,10 +221,12 @@ For all AI Engineering Interview – Questions and Answers: Refer to [AI Enginee
 - What is learning rate scheduling? Why is warmup used?
     - Answer: [How do learning rate schedules and warmup work?](https://outcomeschool.com/blog/learning-rate-schedules-and-warmup)
 - How do you approach hyperparameter tuning?
+    - Answer: [Hyperparameter tuning](https://outcomeschool.com/blog/hyperparameter-tuning)
 - What is model quantization, and when would you use it?
     - Answer: [Quantization](https://outcomeschool.com/blog/how-does-model-quantization-work)
 - How do you ensure fairness and reduce bias in ML models?
 - Explain Grid Search vs Random Search vs Bayesian Optimization.
+    - Answer: [Hyperparameter tuning](https://outcomeschool.com/blog/hyperparameter-tuning)
 - Explain TPE hyperparameter optimization. 
 - Explain Bayesian Optimization.
 - Explain Adam Optimizer.
@@ -521,6 +523,9 @@ For all AI Engineering Interview – Questions and Answers: Refer to [AI Enginee
 - Explain cross-validation and its importance.
     - Answer: [Understanding Cross-Validation in Machine Learning](https://x.com/amitiitbhu/status/1939929240084128137) and [How does Cross-Validation work?](https://outcomeschool.com/blog/cross-validation)
 - What is Hyperparameter Tuning?
+    - Answer: [Hyperparameter tuning](https://outcomeschool.com/blog/hyperparameter-tuning)
+- What is the difference between a parameter and a hyperparameter?
+    - Answer: [Hyperparameter tuning](https://outcomeschool.com/blog/hyperparameter-tuning)
 - How do you evaluate unsupervised learning models?
 - How do you evaluate a clustering algorithm?
 - What metrics would you use for a recommendation system?
