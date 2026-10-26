@@ -184,6 +184,8 @@ For all AI Engineering Interview – Questions and Answers: Refer to [AI Enginee
     - Answer: [Math Behind Gradient Descent](https://outcomeschool.com/blog/math-behind-gradient-descent)
 - What is the difference between collaborative filtering and content-based filtering?
     - Answer: [How does a Recommendation System work?](https://outcomeschool.com/blog/recommendation-system)
+- What is learning to rank? Explain the pointwise, pairwise, and listwise approaches.
+    - Answer: [How does learning to rank work?](https://outcomeschool.com/blog/learning-to-rank)
 - What is the ROC-AUC curve, and how is it interpreted?
     - Answer: [How does the ROC curve and AUC work?](https://outcomeschool.com/blog/roc-curve-and-auc)
 
@@ -578,7 +580,7 @@ For all AI Engineering Interview – Questions and Answers: Refer to [AI Enginee
 - What approach would you take for a sentiment analysis task?
 - How would you design a customer churn prediction model?
 - What would be your approach to ranking search results?
-    - Answer: [How does a Reranker work?](https://outcomeschool.com/blog/how-does-a-reranker-work)
+    - Answer: [How does a Reranker work?](https://outcomeschool.com/blog/how-does-a-reranker-work) and [How does learning to rank work?](https://outcomeschool.com/blog/learning-to-rank)
 - How would you build a system to detect anomalies in network traffic?
 - How do you choose the right machine learning algorithm?
 - What is model drift, and how do you handle it?
