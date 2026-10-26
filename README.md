@@ -141,6 +141,8 @@ For all AI Engineering Interview – Questions and Answers: Refer to [AI Enginee
     - Answer: [How does Self-Supervised Learning work?](https://outcomeschool.com/blog/self-supervised-learning)
 - What is Semi-Supervised Learning?
     - Answer: [How does Semi-Supervised Learning work?](https://outcomeschool.com/blog/semi-supervised-learning)
+- What is Active Learning?
+    - Answer: [How does Active Learning pick which data to label?](https://outcomeschool.com/blog/active-learning)
 - Explain Contrastive Learning
     - Answer: [Contrastive Learning](https://outcomeschool.com/blog/contrastive-learning)
 - What is Generative AI?
