@@ -625,6 +625,7 @@ For all AI Engineering Interview – Questions and Answers: Refer to [AI Enginee
 - Describe your approach to debugging an underperforming ML model.
 - How do you ensure fairness and reduce bias in ML models?
 - Explain MLOps and its key components.
+    - Answer: [How do LLMOps and MLOps differ?](https://outcomeschool.com/blog/llmops-vs-mlops)
 - What is a feature store, and why is it important?
     - Answer: [How does a feature store work?](https://outcomeschool.com/blog/feature-store)
 - What is a model registry, and why is it important?
