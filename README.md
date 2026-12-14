@@ -454,7 +454,7 @@ For all AI Engineering Interview – Questions and Answers: Refer to [AI Enginee
 - What is BPE (Byte Pair Encoding) in LLMs?
     - Answer: [BPE (Byte Pair Encoding) in LLMs](https://www.linkedin.com/posts/pallavi-shekhar_ai-llm-machinelearning-activity-7439218251714166784-XA4O)
 - What is positional embedding in LLMs?
-    - Answer: [Understanding Positional Embedding in LLMs](https://www.linkedin.com/posts/amit-shekhar-iitbhu_machinelearning-datascience-deeplearning-activity-7347119540482265089-cTT1)
+    - Answer: [Understanding Positional Embedding in LLMs](https://www.linkedin.com/posts/amit-shekhar-iitbhu_machinelearning-datascience-deeplearning-activity-7347119540482265089-cTT1) and [What is Positional Encoding in Transformers? Sinusoidal, Learned, RoPE, and ALiBi Explained](https://outcomeschool.com/blog/positional-encoding-in-transformers)
 - What is temperature in the context of LLMs?
     - Answer: [How does Temperature control LLM output?](https://outcomeschool.com/blog/how-does-temperature-control-llm-output)
 - Why do LLMs hallucinate?
