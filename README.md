@@ -497,6 +497,8 @@ For all AI Engineering Interview – Questions and Answers: Refer to [AI Enginee
     - Answer: [Reinforcement Learning from Human Feedback (RLHF)](https://outcomeschool.com/blog/reinforcement-learning-from-human-feedback-rlhf)
 - What is a reward model, and how is it trained?
     - Answer: [What is a Reward Model and How Is It Trained?](https://outcomeschool.com/blog/reward-model)
+- What is the difference between a Process Reward Model (PRM) and an Outcome Reward Model (ORM)?
+    - Answer: [How do Process Reward Models (PRMs) work?](https://outcomeschool.com/blog/process-reward-model-prm)
 - What is RLAIF (Reinforcement Learning from AI Feedback), and how does it differ from RLHF?
     - Answer: [What is RLAIF? Reinforcement Learning from AI Feedback Explained](https://outcomeschool.com/blog/reinforcement-learning-from-ai-feedback-rlaif)
 - Proximal Policy Optimization (PPO)
