@@ -339,6 +339,8 @@ For all AI Engineering Interview – Questions and Answers: Refer to [AI Enginee
     - Answer: [Multimodal AI](https://outcomeschool.com/blog/multimodal-ai)
 - How does a Vision-Language Model (VLM) work?
     - Answer: [How does a Vision-Language Model (VLM) work?](https://outcomeschool.com/blog/vision-language-model-vlm)
+- How does CLIP work, and how does it connect images and text?
+    - Answer: [How does CLIP work? Connecting Images and Text](https://outcomeschool.com/blog/contrastive-language-image-pretraining-clip)
 - How do World Models work?
     - Answer: [How do World Models work?](https://outcomeschool.com/blog/how-do-world-models-work)
 - How do Diffusion Language Models (DLMs) work?
