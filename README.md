@@ -488,7 +488,7 @@ For all AI Engineering Interview – Questions and Answers: Refer to [AI Enginee
 - Why is the context window limited in LLMs?
     - Answer: [Why is the context window limited in LLMs?](https://www.youtube.com/watch?v=CGIhxIaOg3M&lc)
 - Explain Prompting, Retrieval-Augmented Generation (RAG), and Fine-Tuning.
-   - Answer: [Prompting, RAG, and Fine-Tuning](https://outcomeschool.substack.com/p/prompting-vs-rag-vs-fine-tuning)
+   - Answer: [Prompting, RAG, and Fine-Tuning](https://outcomeschool.substack.com/p/prompting-vs-rag-vs-fine-tuning) and [RAG vs Fine-Tuning](https://outcomeschool.com/blog/rag-vs-fine-tuning)
 - What is Mixture of Experts (MoE), and how does it work in models like Mixtral?
     - Answer: [Mixture of Experts Explained](https://outcomeschool.com/blog/mixture-of-experts)
 - What is the difference between dense and sparse models?
