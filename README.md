@@ -49,7 +49,7 @@
 
 ## I teach at Outcome School
 
-- [AI and Machine Learning](https://outcomeschool.com/program/ai-and-machine-learning)
+- [AI Engineering and Machine Learning](https://outcomeschool.com/program/ai-and-machine-learning)
 
 Join Outcome School and get a high-paying tech job: [Outcome School](https://outcomeschool.com)
 
