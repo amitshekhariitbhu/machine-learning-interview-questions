@@ -45,7 +45,7 @@
 - [YouTube](https://youtube.com/@OutcomeSchool)
 - [X/Twitter](https://x.com/outcome_school)
 - [LinkedIn](https://www.linkedin.com/company/outcomeschool)
-- [GitHub](http://github.com/OutcomeSchool)
+- [GitHub](https://github.com/OutcomeSchool)
 
 ## I teach at Outcome School
 
